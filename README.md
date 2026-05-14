@@ -65,6 +65,23 @@ You can connect to the PostgreSQL database using any client (like pgAdmin or DBe
 └── README.md           # Project documentation
 ```
 
+## 📊 System Architecture & Design
+
+### Use Case Diagram
+![Use Case Diagram](Uml/use%20case%20Diagrams.png)
+
+### Class Diagram
+![Class Diagram](Uml/Class%20diagram.png)
+
+### Sequence Diagram
+![Sequence Diagram](Uml/sequence.png)
+
+### Activity Diagram
+![Activity Diagram](Uml/Axtivity%20Diagram.png)
+
+### Component Diagram
+![Component Diagram](Uml/Componet.png)
+
 ## 📄 License
 
 This project is for academic purposes as part of the BESTPRACTICE final project.

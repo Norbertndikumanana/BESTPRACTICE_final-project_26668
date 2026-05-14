@@ -67,19 +67,26 @@ You can connect to the PostgreSQL database using any client (like pgAdmin or DBe
 
 ## 📊 System Architecture & Design
 
-### Use Case Diagram
+This project follows a professional multi-tier architecture, detailed through the following UML diagrams.
+
+### 1. Use Case Diagram
+**What it explains:** This diagram illustrates the functional requirements of the system from a user's perspective. It shows the interactions between the four main actors (Admin, Industry, Supplier, Buyer) and the core system functionalities like Order Management, Product Publishing, and User Authentication.
 ![Use Case Diagram](Uml/use%20case%20Diagrams.png)
 
-### Class Diagram
+### 2. Class Diagram
+**What it explains:** This represents the structural blueprint of the application. It details the data models (User, Product, Order, Notification, Stock) and their relationships (e.g., One User can have many Orders). It also shows the attributes and methods for each core entity.
 ![Class Diagram](Uml/Class%20diagram.png)
 
-### Sequence Diagram
+### 3. Sequence Diagram
+**What it explains:** This diagram captures the dynamic behavior of the system, specifically the "Order-to-Delivery" flow. It shows the step-by-step communication between the Frontend, Backend Controllers, Services, and Database during a transaction.
 ![Sequence Diagram](Uml/sequence.png)
 
-### Activity Diagram
+### 4. Activity Diagram
+**What it explains:** This focuses on the procedural flow of the application. It maps out the decision logic for user registration, login verification, and the lifecycle of an order from "Pending" to "Delivered."
 ![Activity Diagram](Uml/Axtivity%20Diagram.png)
 
-### Component Diagram
+### 5. Component Diagram
+**What it explains:** This provides a high-level view of the physical software components. It shows how the **Frontend (Next.js)**, **Backend (Spring Boot)**, and **Database (PostgreSQL)** are modularized and how they interact through RESTful APIs within the Docker environment.
 ![Component Diagram](Uml/Componet.png)
 
 ## 📄 License
